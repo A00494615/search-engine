@@ -1,0 +1,12 @@
+[project]
+name = "search-engine"
+version = "0.1.0"
+description = "Simplistic SMU search engine for assignment"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4",
+    "flask",
+    "nltk",
+    "requests",
+]
